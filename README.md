@@ -16,6 +16,8 @@ emt-explorer — Visor en tiempo real de los autobuses de la EMT de Málaga sobr
 recetapps + recetapps-back — Gestión de recetas de cocina full-stack: frontend en Angular y backend en Java (Spring Boot) con arquitectura hexagonal.
 dekra-user-crud — Monorepo Angular 19 con arquitectura hexagonal, Angular Material y librería de formularios dinámicos.
 
+rutygim — App en Angular + Capacitor para seguimiento de entrenamientos en el gimnasio. Versión Android.
+
 ## Contacto
 
 ## LinkedIn: linkedin.com/in/manuel71
